@@ -1,8 +1,8 @@
 # blog-app
 blog app
 
-![alt text](view.png)
-![alt text](view1.png)
-![alt text](addblog.png)
-![alt text](edit.png)
-![alt text](login.png)
+![alt text](/screenshots/view.png)
+![alt text](/screenshots/view1.png)
+![alt text](/screenshots/addblog.png)
+![alt text](/screenshots/edit.png)
+![alt text](/screenshots/login.png)
